@@ -1,0 +1,1 @@
+# PCA-Based-Dimensionality-Reduction-for-Human-Activity-Recognition
